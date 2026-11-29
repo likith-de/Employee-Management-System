@@ -6,6 +6,7 @@
 [build.environment]
   NODE_VERSION = "22.16.0"
   NODE_OPTIONS = "--openssl-legacy-provider"
+  REACT_APP_API_BASE_URL = "https://employee-management-system-production-d9029246.up.railway.app/api/v1"
 
 [[redirects]]
   from = "/*"
