@@ -21,7 +21,7 @@ jobs:
           cache-dependency-path: react-frontend/package-lock.json
       - name: Install dependencies
         working-directory: react-frontend
-        run: npm ci
+        run: npm install
       - name: Build frontend
         working-directory: react-frontend
         env:
