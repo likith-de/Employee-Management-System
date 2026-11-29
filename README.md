@@ -1,101 +1,100 @@
-# ReactJS-Spring-Boot-CRUD-Full-Stack-App - Course on YouTube
 
-#### ReactJS + Spring Boot CRUD Full Stack App - 1 - Project Overview
+# Employee Management System
 
-=> https://youtu.be/n43h1eJ2EUE
+A full-stack web application designed to simplify employee record management through a clean, responsive, and user-friendly interface.
 
-#### ReactJS + Spring Boot CRUD Full Stack App - 2 - Project Architecture and Development Process
+## 🚀 Project Overview
 
-=> https://youtu.be/iK__liBIXWk
+The Employee Management System allows users to manage employee information efficiently. It supports essential CRUD operations (Create, Read, Update, Delete) through a React-based frontend and a Spring Boot REST API.
 
-#### ReactJS + Spring Boot CRUD Full Stack App - 3 - Create Spring Boot Project and Configure MySQL
+## 🛠️ Technologies Used
 
-=> https://youtu.be/k5KnAhkRzh4
+**Frontend**
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- Bootstrap
+- Axios
 
-#### ReactJS + Spring Boot CRUD Full Stack App - 4 - Creating JPA Entity + Repository
+**Backend**
+- Java
+- Spring Boot
+- Spring Data JPA
+- REST API
 
-=> https://youtu.be/FZwLlaMmers
+**Database**
+- MySQL
 
-#### ReactJS + Spring Boot CRUD Full Stack App - 5 - Creating List Employee REST API
+**Tools**
+- Visual Studio Code
+- IntelliJ IDEA
+- Maven
+- Git & GitHub
 
-=> https://youtu.be/L57OlxU0fEE
+## ✨ Features
 
-#### ReactJS + Spring Boot CRUD Full Stack App - 6 - Creating React App
+- Add new employee records
+- View all employees
+- Update employee information
+- Delete employee records
+- REST API integration
+- Database connectivity using MySQL
+- Responsive user interface
 
-=> https://youtu.be/tUXiPfNKUWE
+## 📂 Project Structure
 
-#### ReactJS + Spring Boot CRUD Full Stack App - 7 - Add Bootstrap 4 in React App
+```text
+Employee-Management-System/
+├── react-frontend/
+│   ├── public/
+│   ├── src/
+│   └── package.json
+│
+├── springboot-backend/
+│   ├── src/
+│   ├── pom.xml
+│   └── mvnw
+│
+└── README.md
+```
 
-=> https://youtu.be/ArxBR9C1oNA
+## ⚙️ Getting Started
 
-#### ReactJS + Spring Boot CRUD Full Stack App - 8 - Creating React List Employee Component
+### 1. Clone the repository
 
-=> https://youtu.be/Tpt9t5IV7Vw
+```bash
+git clone https://github.com/likith-de/Employee-Management-System.git
+```
 
-#### ReactJS + Spring Boot CRUD Full Stack App - 9 - Connecting React with List Employee REST API
+### 2. Run the frontend
 
-=> https://youtu.be/zXE7dCidXhc
+```bash
+cd react-frontend
+npm install
+npm start
+```
 
-#### ReactJS + Spring Boot CRUD Full Stack App - 10 - Add Header and Footer to React App
+### 3. Run the backend
 
-=> https://youtu.be/LOcy9uFzBBU
+Configure your MySQL database and set these environment variables:
 
-#### ReactJS + Spring Boot CRUD Full Stack App - 11 - Configure Routing
+- `DB_URL`
+- `DB_USERNAME`
+- `DB_PASSWORD`
 
-=> https://youtu.be/z2QAbWy1A40
+Then navigate to `springboot-backend` and run:
 
-#### ReactJS + Spring Boot CRUD Full Stack App - 12 - Creating Add Employee REST API
+```bash
+mvnw.cmd spring-boot:run
+```
 
-=> https://youtu.be/1y3pOPNrGms
+## 👨‍💻 Author
 
-#### ReactJS + Spring Boot CRUD Full Stack App - 13 - Creating React Add Employee Component
+**Likith I N**
 
-=> https://youtu.be/E_7uVf0RCl4
+GitHub: [likith-de](https://github.com/likith-de)
 
-#### ReactJS + Spring Boot CRUD Full Stack App - 14 - React Add Employee Form Handling
+## 📌 Credits
 
-=> https://youtu.be/S5AFJIfRxQU
-
-#### ReactJS + Spring Boot CRUD Full Stack App - 15 - Connecting React with Add Employee REST API
-
-=> https://youtu.be/ieMhlyjPjWo
-
-#### ReactJS + Spring Boot CRUD Full Stack App - 16 - Creating Get Employee By Id REST API
-
-=> https://youtu.be/L5SYbfkOTQA
-
-#### ReactJS + Spring Boot CRUD Full Stack App - 17 - Creating Update Employee REST API
-
-=> https://youtu.be/voJAjtioNN8
-
-#### ReactJS + Spring Boot CRUD Full Stack App - 18 - Creating React Update Employee
-
-=> https://youtu.be/GrIG4-lnLkQ
-
-#### ReactJS + Spring Boot CRUD Full Stack App - 19 - Connecting React with Update Employee REST API
-
-=> https://youtu.be/uPCWBOrU6Vs
-
-#### ReactJS + Spring Boot CRUD Full Stack App - 20 - Add & Update Employee with Single React Component
-
-=> https://youtu.be/ksvDBGF7JRE
-
-#### ReactJS + Spring Boot CRUD Full Stack App - 21 - Creating Delete Employee REST API
-
-=> https://youtu.be/dzgixz4X1KA
-
-#### ReactJS + Spring Boot CRUD Full Stack App - 22 - Connecting React with Delete Employee REST API
-
-=> https://youtu.be/L6wM7x0fqZs
-
-#### ReactJS + Spring Boot CRUD Full Stack App - 23 - Creating React View Employee Component
-
-=> https://youtu.be/XRWnM51Cd7o
-
-#### ReactJS + Spring Boot CRUD Full Stack App - 24 - Design and Show Data on View Employee Page
-
-=> https://youtu.be/XRWnM51Cd7o
-
-#### ReactJS + Spring Boot CRUD Full Stack App - 25 - It's Demo Time and Source Code on GitHub
-
-=> https://youtu.be/FX5HE_gnOTI
+The project is based on the Java Guides ReactJS and Spring Boot CRUD tutorial. Original source and attribution are retained.
