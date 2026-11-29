@@ -1,0 +1,43 @@
+name: Build and test
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  frontend:
+    name: Build React frontend
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "16.20.2"
+          cache: npm
+          cache-dependency-path: react-frontend/package-lock.json
+      - name: Install dependencies
+        working-directory: react-frontend
+        run: npm ci
+      - name: Build frontend
+        working-directory: react-frontend
+        run: npm run build
+
+  backend:
+    name: Test Spring Boot backend
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+      - name: Set up Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+          cache: maven
+      - name: Run backend tests
+        working-directory: springboot-backend
+        run: chmod +x mvnw && ./mvnw -B test

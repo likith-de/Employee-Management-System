@@ -11,10 +11,10 @@ The application provides a browser-based interface for creating, viewing, editin
 | Layer | Technologies |
 |---|---|
 | Frontend | React 16, React Router, Bootstrap, Axios |
-| Backend | Java 17, Spring Boot 3, Spring Data JPA |
+| Backend | Java 17, Spring Boot 3, Spring Data JPA, Spring Boot Actuator |
 | Database | MySQL |
 | Build tools | npm, Maven |
-| Hosting configuration | Netlify (frontend), Docker-ready backend |
+| Deployment configuration | Netlify frontend, Docker-ready backend |
 
 ## Features
 
@@ -32,7 +32,8 @@ The application provides a browser-based interface for creating, viewing, editin
 ```text
 Employee-Management-System/
 ├── react-frontend/       # React application
-├── springboot-backend/   # Spring Boot REST API
+├── springboot-backend/   # Spring Boot REST API and Dockerfile
+├── .github/workflows/    # Continuous integration
 ├── netlify.toml          # Netlify build and SPA routing configuration
 └── README.md
 ```
@@ -61,7 +62,7 @@ CREATE DATABASE employee_management_system;
 
 ### 3. Configure and start the backend
 
-Set these environment variables in the terminal before starting Spring Boot:
+Set these environment variables in a terminal:
 
 | Variable | Local example |
 |---|---|
@@ -70,7 +71,7 @@ Set these environment variables in the terminal before starting Spring Boot:
 | `DB_PASSWORD` | Your MySQL password |
 | `CORS_ALLOWED_ORIGINS` | `http://localhost:3000` |
 
-On Windows Command Prompt:
+On Windows Command Prompt, from the repository root:
 
 ```cmd
 set DB_URL=jdbc:mysql://localhost:3306/employee_management_system?useSSL=false&allowPublicKeyRetrieval=true
@@ -83,9 +84,9 @@ mvnw.cmd spring-boot:run
 
 The API runs on `http://localhost:8080` by default.
 
-### 4. Configure and start the frontend
+### 4. Start the frontend in a second terminal
 
-Copy `.env.example` to `.env` inside `react-frontend` (or create the file) and set:
+From the repository root, create `react-frontend/.env` using `.env.example` as a guide:
 
 ```env
 REACT_APP_API_BASE_URL=http://localhost:8080/api/v1
@@ -119,7 +120,7 @@ Health check: `GET /actuator/health`.
 
 ### Frontend (Netlify)
 
-The root `netlify.toml` configures the frontend base directory, build command, publish directory, and React Router fallback. Connect this repository to Netlify and set the environment variable:
+The root `netlify.toml` configures the frontend base directory, build command, publish directory, and React Router fallback. Connect this repository to Netlify and set:
 
 - `REACT_APP_API_BASE_URL` = `https://YOUR-BACKEND-HOST/api/v1`
 
@@ -127,7 +128,7 @@ Replace the example host with the actual deployed backend URL, then trigger a ne
 
 ### Backend
 
-The backend includes a Dockerfile and reads configuration from environment variables. Configure these on your backend host:
+The backend includes a Dockerfile and reads configuration from environment variables. Configure these on the backend host:
 
 - `DB_URL` — production MySQL JDBC connection URL
 - `DB_USERNAME` — production database username
@@ -139,7 +140,7 @@ Never commit production credentials or a real `.env` file.
 
 ## Credits
 
-This project is based on the Java Guides ReactJS and Spring Boot CRUD tutorial/source. The original tutorial attribution is retained; this repository includes deployment configuration and project-specific setup documentation.
+This project is based on the Java Guides ReactJS and Spring Boot CRUD tutorial/source. Original attribution is retained. This repository also includes project-specific configuration and deployment preparation.
 
 ## Author
 
