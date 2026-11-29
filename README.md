@@ -42,7 +42,7 @@ Employee-Management-System/
 
 ### Prerequisites
 
-- Node.js 16.x and npm
+- Node.js 22.x and npm
 - Java 17
 - MySQL
 - Git
